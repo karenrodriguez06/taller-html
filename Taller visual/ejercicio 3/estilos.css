@@ -1,0 +1,16 @@
+body{
+font-family: Arial;
+background-color:lightskyblue;
+padding:40px;
+}
+
+h1{
+color:rgb(255, 0, 0);
+}
+
+.barra3{
+background-color:#5b00ff;
+color:white;
+padding:10px;
+font-weight:bold;
+}

@@ -1,0 +1,19 @@
+body{
+font-family: Arial;
+background-color:#ffffff;
+padding:40px;
+}
+
+.caja{
+background-color:gray;
+border:2px solid black;
+padding:15px;
+margin-top:20px;
+}
+
+.barra5{
+background-color:#333;
+color:white;
+padding:8px;
+font-weight:bold;
+}
